@@ -124,6 +124,7 @@ const BOSSES_PER_CATEGORY = new Map([
 		'Anomaly',
 		'Arbaziloth',
 		'Ayana the Crimson Curse',
+		'Banner\'s Nemesis',
 		'Bibby Bloodbath',
 		'Black Vixen',
 		'Bloodback',
@@ -207,6 +208,7 @@ const BOSSES_PER_CATEGORY = new Map([
 		'The False God',
 		'The Fear Feaster',
 		'The Flaming Orchid',
+		'The Greedking',
 		'The Lily of Night',
 		'The Mega Magmaoid',
 		'The Monster',
@@ -298,6 +300,9 @@ const BOSSES_PER_CATEGORY = new Map([
 		'Professor Maxxen',
 		'Rahemos',
 		'Rakesh Moonfang',
+		'Ratasha',
+		'Rathena',
+		'Rathilda',
 		'Rotspit',
 		'Shadowstalker',
 		'Sugar Daddy',
@@ -770,6 +775,20 @@ const BOSSES_PER_CATEGORY = new Map([
 		'Mimar Haffar',
 		// Nemesis boss.
 		'Phosphorus',
+	])],
+
+	['banners-return-boss', new Set([
+		// Archfoe boss.
+		'Banner\'s Nemesis',
+	])],
+
+	['i-smell-a-rat-boss', new Set([
+		// Bane bosses.
+		'Ratasha',
+		'Rathena',
+		'Rathilda',
+		// Archfoe boss.
+		'The Greedking',
 	])],
 
 ]);
